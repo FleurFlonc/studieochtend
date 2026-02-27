@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Studieochtend</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="wrap">
+    <header class="header">
+      <h1>Studieochtend</h1>
+      <div class="sub stepsIntro">
+        <div><b>Stap 1:</b> draai een categorie</div>
+        <div><b>Stap 2:</b> draai een opdracht</div>
+        <div><b>Stap 3:</b> klik na iedere opdracht die je hebt gedaan op <b>Reset</b> voor een nieuwe opdracht (en categorie).</div>
+      </div>
+    </header>
+
+    <section class="stage">
+      <div class="wheelBox">
+        <canvas id="wheel" width="700" height="700" aria-label="Opdrachtenrad"></canvas>
+        <div class="pointer" aria-hidden="true"></div>
+        <div class="wheelBadge" id="wheelModeBadge" aria-hidden="true">CATEGORIE</div>
+      </div>
+
+      <div class="controls">
+        <div class="stepper" aria-label="Huidige stap">
+          <div class="step active" id="stepCat">
+            <div class="dot"></div>
+            <div class="txt">
+              <div class="lbl">Stap 1</div>
+              <div class="val">Categorie</div>
+            </div>
+          </div>
+          <div class="step" id="stepTask">
+            <div class="dot"></div>
+            <div class="txt">
+              <div class="lbl">Stap 2</div>
+              <div class="val">Opdracht</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="btnRow">
+          <button id="spinBtn" class="primary">DRAAI</button>
+          <button id="resetBtn" class="ghost" title="Terug naar categorie-rad">Reset</button>
+        </div>
+
+        <div class="picked">
+          <div class="pickedTitle">Gekozen categorie</div>
+          <div class="pickedBig" id="pickedCategoryBig">—</div>
+          <div class="pickedSmall" id="pickedCategoryHint">Draai eerst een categorie.</div>
+        </div>
+
+        <div class="result">
+          <h2>Opdracht</h2>
+          <div id="resultCard" class="card muted">
+            <p class="hint">Nog niets gedraaid. Klik op <b>DRAAI</b> om een categorie te kiezen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Tip: host op GitHub Pages of open lokaal als bestand. Geen backend nodig.
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
